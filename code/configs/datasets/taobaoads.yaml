@@ -1,0 +1,4 @@
+dataset:
+  name: taobaoads
+  data_dir: ../dataset/taobaoads
+  user_id_field: userid

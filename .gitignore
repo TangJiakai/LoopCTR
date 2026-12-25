@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files
+*.pkl
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.gz
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.bz2
+*.xz
+*.7z
+*.rar
+*.cache
+
+# Model outputs & checkpoints
+outputs/
+results/
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+*.log
+wandb/
+nohup.out
+
+# Local paper drafts
+*.pdf
+
+# Misc
+.env
+.claude/

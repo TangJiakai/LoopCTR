@@ -1,0 +1,7 @@
+torch>=2.4
+numpy>=1.24
+scipy>=1.10
+ruamel.yaml>=0.17
+
+# Optional: experiment tracking
+# wandb

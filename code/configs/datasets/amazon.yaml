@@ -1,0 +1,4 @@
+dataset:
+  name: amazon
+  data_dir: ../dataset/amazon/
+  user_id_field: user_id

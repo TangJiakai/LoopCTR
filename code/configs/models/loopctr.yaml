@@ -1,0 +1,21 @@
+model:
+  name: loopctr
+  embed_dim: 64
+  n_heads: 4
+  d_ff: 256
+  d_attn: 256
+  num_experts: 4
+  top_k: 2
+  loop_count: 2
+  n_streams: 2
+  dropout: 0.1
+  # Q-Former compression
+  long_seq_threshold: 200
+  qformer_num_queries: 16
+  qformer_n_heads: 4
+  qformer_num_layers: 1
+  # MoE
+  moe_balance_coeff: 0.01
+  moe_balance_mode: masked  # Use paper to replay the original training objective.
+  # Prediction head
+  head_hidden_dims: [128, 64]

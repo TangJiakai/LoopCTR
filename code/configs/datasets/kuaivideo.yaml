@@ -1,0 +1,4 @@
+dataset:
+  name: kuaivideo
+  data_dir: ../dataset/kuaivideo/
+  user_id_field: user_id
